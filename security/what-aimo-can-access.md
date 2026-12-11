@@ -1,9 +1,9 @@
-# What Kousha can access
+# What Aimo can access
 
-Kousha is run by a single owner. There are no support agents or shared admin accounts. All provider accounts (Cloudflare, Resend, Google Cloud / Firebase, GitHub) use multi-factor authentication.
+Aimo is run by a single owner. There are no support agents or shared admin accounts. All provider accounts (Cloudflare, Resend, Google Cloud / Firebase, GitHub) use multi-factor authentication.
 
-## Account data (Kousha server)
-| Data | Can Kousha see it? |
+## Account data (Aimo server)
+| Data | Can Aimo see it? |
 |---|---|
 | Display name, email address, Google profile picture URL | **Yes** |
 | Passwords | **No.** Only a salted, peppered hash is stored. |
@@ -23,8 +23,8 @@ Visible only in aggregate, and not linked to your account:
 You can [opt out of analytics](../privacy-and-permissions/analytics.md).
 
 ## Other data
-| Data | Can Kousha see it? |
+| Data | Can Aimo see it? |
 |---|---|
 | AI prompts | **Not applicable today.** See [AI requests](ai-requests.md). |
-| Calendar, microphone audio, notifications | **[To confirm]** Not sent to Kousha servers. |
+| Calendar, microphone audio, notifications | **[To confirm]** Not sent to Aimo servers. |
 | Task content | **No.** Synced content is stored encrypted and we have no access to keys to read or recover it. If you lose your password, we cannot recover your data. Technical details will be added. |

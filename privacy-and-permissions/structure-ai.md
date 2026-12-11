@@ -1,7 +1,7 @@
 # Structure AI
 
 {% hint style="warning" %}
-**Current status:** The Kousha server does **not** currently process any AI requests. Update this page when the feature launches. **[To confirm]**
+**Current status:** The Aimo server does **not** currently process any AI requests. Update this page when the feature launches. **[To confirm]**
 {% endhint %}
 
 ## What it is
@@ -16,7 +16,7 @@ Only the text needed for the request. Account identifiers (user ID, email, name,
 ## Who processes it
 **[To confirm]** The AI provider name, and whether your content is used to train models (state clearly: **yes** or **no**).
 
-## What Kousha stores
+## What Aimo stores
 **[To confirm]** Recommended: no prompts or responses are stored. Only minimal metadata (time, status, size) is kept for **[N]** days to prevent abuse.
 
 ## Your status and control

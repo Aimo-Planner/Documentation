@@ -8,7 +8,7 @@ You can permanently delete your account and cloud data at any time, in the app o
 3. Enter the 6-digit code we email you.
 
 ## On the web
-Go to **kousha.app/delete-account** and follow the same steps (confirmation phrase + emailed code). You don't need the app installed.
+Go to **getaimo.app/delete-account** and follow the same steps (confirmation phrase + emailed code). You don't need the app installed.
 
 ## What is deleted
 Your user record and all associated rows in our database: sessions, passkeys, 2FA data, recovery codes, and pending codes.

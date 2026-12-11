@@ -1,9 +1,9 @@
-# Welcome to Kousha
+# Welcome to Aimo
 
-Kousha is a task manager for Android. This documentation explains how to use it, and how your data and permissions are handled.
+Aimo is a task manager for Android. This documentation explains how to use it, and how your data and permissions are handled.
 
 {% hint style="info" %}
-**Your data, your control.** Every data-sharing choice in Kousha is optional, explained in plain language, and can be changed at any time. See [Privacy & Permissions](privacy-and-permissions/README.md).
+**Your data, your control.** Every data-sharing choice in Aimo is optional, explained in plain language, and can be changed at any time. See [Privacy & Permissions](privacy-and-permissions/README.md).
 {% endhint %}
 
 ## Where to start

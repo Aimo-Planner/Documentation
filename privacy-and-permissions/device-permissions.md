@@ -1,11 +1,11 @@
 # Device & app permissions
 
-Kousha asks for permissions only when a feature needs them. You can change any of them in **Android Settings → Apps → Kousha → Permissions**.
+Aimo asks for permissions only when a feature needs them. You can change any of them in **Android Settings → Apps → Aimo → Permissions**.
 
 ## Calendar
 - **Why:** **[To confirm]** Show calendar events next to tasks / add tasks to your calendar.
-- **What Kousha reads:** **[To confirm]**
-- **Is it uploaded?** **[To confirm]** Calendar data is not sent to Kousha servers.
+- **What Aimo reads:** **[To confirm]**
+- **Is it uploaded?** **[To confirm]** Calendar data is not sent to Aimo servers.
 - **If denied:** Calendar features are unavailable. Everything else works.
 
 ## Microphone and transcription

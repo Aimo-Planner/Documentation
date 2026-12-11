@@ -5,7 +5,7 @@
 {% endhint %}
 
 ## What it is
-An optional, separate choice to share extra data to help improve Kousha. It is **off by default** and independent from [anonymous analytics](analytics.md).
+An optional, separate choice to share extra data to help improve Aimo. It is **off by default** and independent from [anonymous analytics](analytics.md).
 
 ## What is donated
 - **[To confirm]** e.g. anonymized task structure or patterns used to improve suggestions
@@ -15,7 +15,7 @@ An optional, separate choice to share extra data to help improve Kousha. It is *
 To improve features such as task suggestions and Structure AI.
 
 ## Who can see it
-**[To confirm]** Only the Kousha owner. Not sold or shared with advertisers.
+**[To confirm]** Only the Aimo owner. Not sold or shared with advertisers.
 
 ## Your status
 Settings → Privacy → **Donate your data: On / Off**

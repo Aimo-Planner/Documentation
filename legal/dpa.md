@@ -1,11 +1,11 @@
 # Data Processing Agreement (DPA)
 
 {% hint style="warning" %}
-Template summary only. Because Kousha currently stores account data only, a DPA may not be required yet. It becomes relevant when Structure Cloud stores your content or Structure AI processes it. Have a lawyer prepare the final agreement, ideally based on the EU Commission's standard contractual clauses (Art. 28 GDPR).
+Template summary only. Because Aimo currently stores account data only, a DPA may not be required yet. It becomes relevant when Structure Cloud stores your content or Structure AI processes it. Have a lawyer prepare the final agreement, ideally based on the EU Commission's standard contractual clauses (Art. 28 GDPR).
 {% endhint %}
 
 ## When it applies
-When we process personal data **on your behalf** (for example, content you store in Structure Cloud or send to Structure AI). Parties: you (controller) and Kousha (processor).
+When we process personal data **on your behalf** (for example, content you store in Structure Cloud or send to Structure AI). Parties: you (controller) and Aimo (processor).
 
 ## Key commitments
 - **Instructions:** we process only on your documented instructions and only to provide the Service.

@@ -6,12 +6,12 @@
 Draft. Have a lawyer review it, especially liability limits, governing law and consumer-rights wording for your markets.
 {% endhint %}
 
-These Terms govern your use of the Kousha app and Kousha Account service (the "Service"), provided by **[To confirm: Alireza Taherzadeh, Artaherzadeh@gmail.com]** ("Kousha", "we"). By using the Service you agree to them.
+These Terms govern your use of the Aimo app and Aimo Account service (the "Service"), provided by **[To confirm: Alireza Taherzadeh, Artaherzadeh@gmail.com]** ("Aimo", "we"). By using the Service you agree to them.
 
 By creating an account or using the Service, you agree to these Terms.
 
 ## 1. Eligibility
-Kousha has no minimum age. If you are under the age of majority in your country, review these Terms with a parent or guardian. You must be able to form a binding contract, or have a parent or guardian's permission.
+Aimo has no minimum age. If you are under the age of majority in your country, review these Terms with a parent or guardian. You must be able to form a binding contract, or have a parent or guardian's permission.
 
 ## 2. Your account
 - You need an account for cloud features. Keep your password and sign-in methods secure.
@@ -23,7 +23,7 @@ Do not: reverse engineer the Service except where the law allows; bypass securit
 If your use threatens the Service we may take reasonable steps, including suspending access.
 
 ## 4. Your content
-You own your content. Kousha claims no ownership. Synced content is stored encrypted, and we cannot read or recover it. If you lose your password, we cannot recover your data. You grant us a limited license to host, store and process it only as needed to operate and improve the Service. You are responsible for having the rights to what you store, and for backing up your content. Use [Export your data](../privacy-and-permissions/export-your-data.md).
+You own your content. Aimo claims no ownership. Synced content is stored encrypted, and we cannot read or recover it. If you lose your password, we cannot recover your data. You grant us a limited license to host, store and process it only as needed to operate and improve the Service. You are responsible for having the rights to what you store, and for backing up your content. Use [Export your data](../privacy-and-permissions/export-your-data.md).
 
 ## 5. Privacy
 Our [Privacy Policy](privacy-policy.md) is part of these Terms. You can opt out of analytics and marketing emails in Settings → Privacy.

@@ -1,13 +1,13 @@
 # Anonymous analytics
 
-Kousha uses **Google Analytics for Firebase** and **Firebase Crashlytics** (both Google). The data is anonymous, and you can opt out of analytics at any time.
+Aimo uses **Google Analytics for Firebase** and **Firebase Crashlytics** (both Google). The data is anonymous, and you can opt out of analytics at any time.
 
 {% hint style="warning" %}
 **[To confirm]** Check the list below against your Firebase configuration before publishing.
 {% endhint %}
 
 ## What it is
-Anonymous usage statistics and crash reports that show how Kousha is used and where it breaks.
+Anonymous usage statistics and crash reports that show how Aimo is used and where it breaks.
 
 ## What we can see
 | Category | Examples |
@@ -37,9 +37,9 @@ Settings → Privacy shows **"Sharing analytics: On / Off"**.
 2. Turn off **Share anonymous analytics**.
 
 ## What happens when it is off
-- Kousha stops sending Google Analytics data.
+- Aimo stops sending Google Analytics data.
 - **[To confirm]** Crash reporting is also disabled (or: crash reports remain on because they are needed for stability).
-- Kousha works exactly the same.
+- Aimo works exactly the same.
 - Data already collected is anonymous and can't be linked to you, so it can't be individually deleted. It expires after the retention period set in Firebase **[To confirm]**.
 
 ## Providers

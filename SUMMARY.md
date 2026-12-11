@@ -1,20 +1,20 @@
 ﻿# Table of contents
 
-* [Welcome to Kousha](README.md)
+* [Welcome to Aimo](README.md)
 
 ## Getting Started
 
-* [What is Kousha](getting-started/README.md)
+* [What is Aimo](getting-started/README.md)
 * [Create an account & sign in](getting-started/account.md)
 
-## Using Kousha
+## Using Aimo
 
-* [Tasks & lists](using-kousha/tasks.md)
-* [Reminders & notifications](using-kousha/reminders.md)
-* [Calendar](using-kousha/calendar.md)
-* [Voice input & transcription](using-kousha/voice.md)
-* [Structure Cloud](using-kousha/structure-cloud.md)
-* [Structure AI](using-kousha/structure-ai.md)
+* [Tasks & lists](using-aimo/tasks.md)
+* [Reminders & notifications](using-aimo/reminders.md)
+* [Calendar](using-aimo/calendar.md)
+* [Voice input & transcription](using-aimo/voice.md)
+* [Structure Cloud](using-aimo/structure-cloud.md)
+* [Structure AI](using-aimo/structure-ai.md)
 
 ## Privacy & Permissions
 
@@ -32,7 +32,7 @@
 
 * [Overview](security/README.md)
 * [How your data is stored](security/data-storage.md)
-* [What Kousha can access](security/what-kousha-can-access.md)
+* [What Aimo can access](security/what-aimo-can-access.md)
 * [Encryption](security/encryption.md)
 * [Sign-in & account security](security/authentication.md)
 * [AI requests](security/ai-requests.md)
