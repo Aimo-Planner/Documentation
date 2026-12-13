@@ -1,4 +1,4 @@
-﻿# Structure AI
+﻿# Aimo AI
 
 [To write]
 

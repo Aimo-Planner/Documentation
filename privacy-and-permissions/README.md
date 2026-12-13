@@ -6,15 +6,12 @@ You decide what Aimo shares and what it can access. This page shows every choice
 
 | Choice / permission | Purpose | Default | Where to change it |
 |---|---|---|---|
-| [Anonymous analytics](analytics.md) | Fix bugs, improve features | **[To confirm: On/Off]** | Settings → Privacy → Share anonymous analytics |
-| [Donate your data](donate-your-data.md) | Help improve Aimo with extra data | Off | Settings → Privacy → Donate your data |
-| [Structure Cloud](structure-cloud.md) | Sync across devices | **[To confirm]** | Settings → Structure Cloud |
-| [Structure AI](structure-ai.md) | AI help on request | **[To confirm]** | Settings → Structure AI |
-| [Calendar access](device-permissions.md#calendar) | Show and add events | Off until you allow | Android Settings → Apps → Aimo → Permissions |
-| [Microphone & transcription](device-permissions.md#microphone-and-transcription) | Voice input | Off until you allow | Android Settings → Apps → Aimo → Permissions |
-| [Notifications](device-permissions.md#notifications) | Task reminders | Off until you allow | Android Settings → Apps → Aimo → Notifications |
-| [Feature updates](communications.md) | News about new features | **[To confirm]** | Settings → Privacy → Updates |
-| [Surveys](communications.md) | Invitations to give feedback | **[To confirm]** | Settings → Privacy → Surveys |
+| [Anonymous analytics](analytics.md) | Fix bugs, improve features | On (opt-out anytime) | Settings → Privacy → Anonymous Analytics |
+| [Aimo Cloud](structure-cloud.md) | Sync across devices | On when signed in | Settings → Aimo Cloud |
+| [Aimo AI](structure-ai.md) | On-device voice & future AI help | On-device models optional | Settings → AI & Models |
+| [Calendar access](device-permissions.md#calendar) | Show and add events | Off until you allow | Settings → Privacy → Calendar Access |
+| [Microphone & transcription](device-permissions.md#microphone-and-transcription) | Voice input | Off until you allow | Settings → Privacy → Microphone & Voice |
+| [Notifications](device-permissions.md#notifications) | Task reminders | Off until you allow | Settings → Notifications |
 
 {% hint style="info" %}
 In the app, each choice shows its current status (for example **"Sharing analytics: On"**) next to a switch that turns it off.

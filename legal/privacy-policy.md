@@ -15,7 +15,7 @@ Alireza Taherzadeh (sole owner of Aimo). Email: Artaherzadeh@gmail.com. **[To co
 ## 2. Data we process
 
 ### 2.1 Account data (Aimo Account)
-When you create an account we process your **email address**, **display name**, a **password hash** (never the password), and, if you use Google Sign-In, your Google **profile picture URL**. If you enable them, we also store **passkey public keys** and **encrypted authenticator (2FA) secrets and recovery-code hashes**.
+When you create an account we process your **email address**, **display name**, a **password hash** (never the password), and an optional **profile picture**. Uploaded, generated, or optionally imported Google profile pictures are resized on your device to `128×128` WebP (with EXIF metadata stripped), encrypted by our server with **AES-256-GCM**, and stored in our EU GDPR Cloudflare R2 bucket (`aimo-profile`) with no public URL. If you sign in with Google, using your Google profile picture is optional and **off by default**.
 
 We also keep technical session data: a hashed refresh token, device name, and creation date for each signed-in device.
 
@@ -24,12 +24,10 @@ Purpose: to create and secure your account and let you sign in. Legal basis: per
 ### 2.2 Account emails
 We send emails to run your account: sign-up verification, password reset, email change, account deletion codes and security notices. These are delivered by Resend. Security and account emails cannot be switched off.
 
-**What we can see about these emails.** Through our email provider's dashboard we can see which system emails were requested for your address, their content (which includes the verification codes or links inside them), whether each email was delivered and **opened**, and the date it was sent. We use this only to troubleshoot delivery and to protect your account.
-
-Marketing emails (feature updates, surveys) are optional and you can opt out at any time.
+**What we can see about these emails.** Through our email provider's dashboard we can see which system emails were requested for your address, their content (which includes the verification codes or links inside them), whether each email was delivered and **opened**, and the date it was sent. We use this only to troubleshoot delivery and to protect your account. Aimo does not send marketing emails, feature-update newsletters, or survey emails.
 
 ### 2.3 Content you create in Aimo
-Your content is stored on your device (attachments remain local-only on your device in v1). When you enable Structure Cloud sync, your task and routine content is stored encrypted inside your chosen regional database (**Europe (GDPR)**, **United States**, or **Global**). See [Structure Cloud](../privacy-and-permissions/structure-cloud.md) and [How your data is stored](../security/data-storage.md).
+Your content is stored on your device (attachments remain local-only on your device in v1). When you enable Aimo Cloud sync, your task, area, tag, checklist, and routine content is encrypted with **AES-256-GCM** (`DATA_ENCRYPTION_KEY`) and stored inside your chosen regional database (**Europe (GDPR)**, **United States**, or **Global**). See [Aimo Cloud](../privacy-and-permissions/structure-cloud.md) and [How your data is stored](../security/data-storage.md).
 
 ### 2.4 Analytics and crash data (Google Analytics and Firebase)
 Aimo uses **Google Analytics for Firebase** and **Firebase Crashlytics** (Google) to understand usage and to find and fix crashes. This data is **anonymous**: we do not link it to your name or email, and we never send task content.
@@ -42,26 +40,23 @@ Data collected can include:
 
 Legal basis: your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time.
 
-### 2.5 Donate your data
-If you choose to donate your data, we process what is listed on [Donate your data](../privacy-and-permissions/donate-your-data.md) to improve Aimo's intelligent features. Legal basis: consent, which you can withdraw at any time with effect for the future.
+### 2.5 Aimo AI & on-device voice models
+On-device speech recognition runs locally on your phone so voice audio never leaves your device. Currently the Aimo server processes no AI requests. See [AI requests](../security/ai-requests.md).
 
-### 2.6 Structure AI
-**[To confirm]** When you use Structure AI, the text you submit is processed to answer your request. See [AI requests](../security/ai-requests.md). Currently the Aimo server processes no AI requests.
-
-### 2.7 Device permissions
+### 2.6 Device permissions
 Calendar, microphone and notification permissions are optional and handled as described in [Device permissions](../privacy-and-permissions/device-permissions.md).
 
-### 2.8 Website and server logs
+### 2.7 Website and server logs
 When you use our website or API, our infrastructure provider processes technical data such as IP address, request time and requested resource for security and operation. Legal basis: legitimate interest (Art. 6(1)(f) GDPR).
 
-### 2.9 Contact and surveys
-If you contact us, we process your message and email address to answer you. If you opt in to feature updates or surveys, we use your email for that purpose until you opt out.
+### 2.8 Contact
+If you contact us, we process your message and email address to answer you.
 
 ## 3. How we use data
 To provide and secure Aimo, to fix bugs, to improve features, to send required account notices, and to comply with law. We do not sell your personal data and we do not use it for advertising.
 
 ## 4. Who receives data
-We use these providers, listed in full on [Third-party services](subprocessors.md): Cloudflare (hosting, database), Resend (account emails), Google (Sign-In, Analytics, Firebase Crashlytics). They process data only to provide their service. Some are outside the EU/EEA; where required we rely on EU Standard Contractual Clauses or equivalent safeguards.
+We use these providers, listed in full on [Third-party services](subprocessors.md): Cloudflare (hosting, database, encrypted R2 profile picture storage), Resend (account emails), Google (Sign-In, Analytics, Firebase Crashlytics). They process data only to provide their service. Some are outside the EU/EEA; where required we rely on EU Standard Contractual Clauses or equivalent safeguards.
 
 We may also disclose data when required by law, to enforce our terms, or to prevent fraud and security incidents.
 
@@ -74,8 +69,8 @@ Account data is kept until you delete your account. When you request deletion, o
 ## 7. Your rights
 You can request access, correction, deletion, restriction, portability, and you can object to processing or withdraw consent at any time.
 - **Delete** your account in the app or at getaimo.app/delete-account.
-- **Export** your data from Settings → Privacy.
-- **Opt out** of analytics and data donation in Settings → Privacy.
+- **Export** your data from Settings → Integrations & Data.
+- **Opt out** of anonymous analytics in Settings → Privacy.
 - For anything else, email Artaherzadeh@gmail.com.
 
 Because analytics data is anonymous, we cannot identify and delete an individual's analytics records.

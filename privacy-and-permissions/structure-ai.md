@@ -1,4 +1,4 @@
-# Structure AI
+# Aimo AI
 
 {% hint style="warning" %}
 **Current status:** The Aimo server does **not** currently process any AI requests. Update this page when the feature launches. **[To confirm]**
@@ -20,6 +20,6 @@ Only the text needed for the request. Account identifiers (user ID, email, name,
 **[To confirm]** Recommended: no prompts or responses are stored. Only minimal metadata (time, status, size) is kept for **[N]** days to prevent abuse.
 
 ## Your status and control
-Settings → Structure AI → **On / Off**. When off, no text is ever sent to an AI provider.
+Settings → AI & Models. When server-side AI is off, no text is ever sent to an AI provider.
 
 More detail: [AI requests](../security/ai-requests.md).

@@ -11,7 +11,7 @@ You can permanently delete your account and cloud data at any time, in the app o
 Go to **getaimo.app/delete-account** and follow the same steps (confirmation phrase + emailed code). You don't need the app installed.
 
 ## What is deleted
-Your user record and all associated rows in our database: sessions, passkeys, 2FA data, recovery codes, and pending codes.
+Your user record, your encrypted profile picture in Cloudflare R2 (`aimo-profile`), and all associated rows in our database: sessions and pending codes.
 
 ## What happens next
 - Deletion is **permanent and cannot be undone**.

@@ -23,10 +23,10 @@ Do not: reverse engineer the Service except where the law allows; bypass securit
 If your use threatens the Service we may take reasonable steps, including suspending access.
 
 ## 4. Your content
-You own your content. Aimo claims no ownership. Synced content is stored encrypted, and we cannot read or recover it. If you lose your password, we cannot recover your data. You grant us a limited license to host, store and process it only as needed to operate and improve the Service. You are responsible for having the rights to what you store, and for backing up your content. Use [Export your data](../privacy-and-permissions/export-your-data.md).
+You own your content. Aimo claims no ownership. Synced Aimo Cloud content is encrypted at rest using server-managed AES-256-GCM encryption inside your chosen regional database. You grant us a limited license to host, store and process it only as needed to operate and improve the Service. You are responsible for having the rights to what you store, and for backing up your content. Use [Export your data](../privacy-and-permissions/export-your-data.md).
 
 ## 5. Privacy
-Our [Privacy Policy](privacy-policy.md) is part of these Terms. You can opt out of analytics and marketing emails in Settings → Privacy.
+Our [Privacy Policy](privacy-policy.md) is part of these Terms. You can opt out of anonymous analytics in Settings → Privacy.
 
 ## 6. Software license
 We grant you a personal, non-exclusive, non-transferable, limited license to use the app for its intended purpose. Updates may install automatically. You may not copy, rent, sublicense or transfer the software.

@@ -13,20 +13,18 @@
 * [Reminders & notifications](using-aimo/reminders.md)
 * [Calendar](using-aimo/calendar.md)
 * [Voice input & transcription](using-aimo/voice.md)
-* [Structure Cloud](using-aimo/structure-cloud.md)
-* [Structure AI](using-aimo/structure-ai.md)
+* [Aimo Cloud](using-aimo/structure-cloud.md)
+* [Aimo AI](using-aimo/structure-ai.md)
 
 ## Privacy & Permissions
 
 * [Overview: your data at a glance](privacy-and-permissions/README.md)
 * [Anonymous analytics](privacy-and-permissions/analytics.md)
-* [Donate your data](privacy-and-permissions/donate-your-data.md)
-* [Structure Cloud](privacy-and-permissions/structure-cloud.md)
-* [Structure AI](privacy-and-permissions/structure-ai.md)
+* [Aimo Cloud](privacy-and-permissions/structure-cloud.md)
+* [Aimo AI](privacy-and-permissions/structure-ai.md)
 * [Export your data](privacy-and-permissions/export-your-data.md)
 * [Delete your account](privacy-and-permissions/delete-your-account.md)
 * [Device & app permissions](privacy-and-permissions/device-permissions.md)
-* [Updates & surveys](privacy-and-permissions/communications.md)
 
 ## Security & Data Handling
 

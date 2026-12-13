@@ -5,11 +5,10 @@ Aimo is run by a single owner. There are no support agents or shared admin accou
 ## Account data (Aimo server)
 | Data | Can Aimo see it? |
 |---|---|
-| Display name, email address, Google profile picture URL | **Yes** |
+| Display name, email address | **Yes** |
+| Profile picture (`aimo-profile` R2) | **Not visible in storage.** Resized to `128×128` (EXIF stripped) and stored as server-encrypted AES-256-GCM ciphertext in EU GDPR Cloudflare R2 (`aimo-profile`), with no public URL and unreadable in the R2 dashboard. Uses server-managed encryption (`DATA_ENCRYPTION_KEY`), not end-to-end encryption. Using your Google profile picture on Google Sign-In is optional and off by default. |
 | Passwords | **No.** Only a salted, peppered hash is stored. |
-| 2FA secrets and recovery codes | **No.** Encrypted or hashed. |
 | Refresh tokens and one-time codes | **No.** Hashed only. |
-| Passkey private keys and biometrics | **No.** They never leave your device. |
 | Email contents and codes | **Yes, for system emails.** Through the email provider (Resend) we can see which emails were requested for your address, their content (including the codes or links inside), whether each was delivered and **opened**, and the date sent. |
 
 ## Anonymous analytics and crashes (Google Analytics and Firebase)
@@ -27,4 +26,4 @@ You can [opt out of analytics](../privacy-and-permissions/analytics.md).
 |---|---|
 | AI prompts | **Not applicable today.** See [AI requests](ai-requests.md). |
 | Calendar, microphone audio, notifications | **[To confirm]** Not sent to Aimo servers. |
-| Task content | **No.** Synced content is stored encrypted and we have no access to keys to read or recover it. If you lose your password, we cannot recover your data. Technical details will be added. |
+| Task & routine content (Aimo Cloud) | **Not visible in plaintext in storage.** Synced content is stored as server-encrypted AES-256-GCM ciphertext (`DATA_ENCRYPTION_KEY`) in your regional database and never exposed in logs or admin views. Uses server-managed encryption (not end-to-end encryption) so password resets and Google Sign-In continue to work seamlessly. |

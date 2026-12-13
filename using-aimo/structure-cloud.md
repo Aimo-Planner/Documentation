@@ -1,4 +1,4 @@
-﻿# Structure Cloud
+﻿# Aimo Cloud
 
 [To write]
 
