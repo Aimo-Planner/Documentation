@@ -1,0 +1,12 @@
+{
+  "title": "Legal",
+  "description": "Privacy Policy, Terms & DPA",
+  "icon": "Document",
+  "root": true,
+  "pages": [
+    "privacy-policy",
+    "terms",
+    "subprocessors",
+    "dpa"
+  ]
+}

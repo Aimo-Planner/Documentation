@@ -1,0 +1,15 @@
+{
+  "title": "Privacy & Permissions",
+  "description": "Your data choices & app permissions",
+  "icon": "Lock",
+  "root": true,
+  "pages": [
+    "index",
+    "analytics",
+    "structure-cloud",
+    "structure-ai",
+    "export-your-data",
+    "delete-your-account",
+    "device-permissions"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Using Aimo",
+  "icon": "Task",
+  "pages": [
+    "tasks",
+    "reminders",
+    "calendar",
+    "voice",
+    "structure-cloud",
+    "structure-ai"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "title": "Help",
+  "icon": "Help",
+  "pages": [
+    "faq",
+    "troubleshooting",
+    "contact",
+    "changelog"
+  ]
+}
