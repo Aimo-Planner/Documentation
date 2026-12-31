@@ -50,5 +50,6 @@
 * [Privacy Policy](legal/privacy-policy.md)
 * [Terms of Service](legal/terms.md)
 * [Third-party services](legal/subprocessors.md)
+* [Third-party licenses](legal/third-party-licenses.md)
 * [Data Processing Agreement](legal/dpa.md)
 

@@ -1,3 +1,0 @@
-# Cloudflare Pages rewrites so `/docs/<page>.md` serves the pre-generated static Markdown.
-/docs.md /llms.mdx/docs.md 200
-/docs/*.md /llms.mdx/docs/:splat.md 200
